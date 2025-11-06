@@ -8,7 +8,7 @@ const userInfoContainer = document.querySelector(".user-info-container");
 
 // initial stuffs
 let currentTab = userTab; // initail at user tab
-const API_KEY = "46fc97358c2273a8dfd9d34350f8383b";
+const API_KEY = "Write your API key here";
 currentTab.classList.add("current-tab"); // to highlight the curr tab
 getFromSessionStorage(); // Initially tried to get coordinates from session storage
 
